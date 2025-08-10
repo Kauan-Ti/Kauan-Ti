@@ -1,16 +1,13 @@
-## Hi there 👋
+## Olá Mundo!, eu sou o Kauan-Ti👋
 
-<!--
-**Kauan-Ti/Kauan-Ti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br />
 
-Here are some ideas to get you started:
+**Sobre min:**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 Procuro pelo meu primeiro emprego
+
+- 📈 Atualmente estou cursando faculdade de Ciências da Computação
+
+- 💬 Estou estudando Python
+  
+- 😄 Ele/Dele
